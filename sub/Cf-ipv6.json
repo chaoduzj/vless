@@ -1,152 +1,152 @@
 [
     {
         "colo": "Default",
-        "ip": "2606:4700:8de8:be5f:e90c:c39f:b5ed:ff5f",
+        "ip": "2606:4700:7:d93e:2c79:577e:29d6:844",
+        "latency": 16,
+        "line": "CM",
+        "loss": 10,
+        "node": "NETCUP",
+        "speed": 1292,
+        "time": "2026-12-21 07:19:19"
+    },
+    {
+        "colo": "Default",
+        "ip": "2606:4700:7:d607:ff1b:492d:a60b:7533",
         "latency": 3,
         "line": "CM",
         "loss": 0,
         "node": "NETCUP",
         "speed": 1292,
-        "time": "2026-12-21 00:19:18"
+        "time": "2026-12-21 07:19:18"
     },
     {
         "colo": "Default",
-        "ip": "2606:4700:8de8:95ce:9904:98b7:d1f1:ee83",
+        "ip": "2606:4700:83bb:21f9:7cd9:748f:a34:e94b",
+        "latency": 144,
+        "line": "CM",
+        "loss": 0,
+        "node": "NETCUP",
+        "speed": 1292,
+        "time": "2026-12-21 07:19:18"
+    },
+    {
+        "colo": "Default",
+        "ip": "2606:4700:9769:15e4:f8b1:57f0:193e:f5da",
         "latency": 3,
         "line": "CM",
         "loss": 0,
         "node": "NETCUP",
         "speed": 1292,
-        "time": "2026-12-21 00:19:18"
+        "time": "2026-12-21 07:19:18"
     },
     {
         "colo": "Default",
-        "ip": "2606:4700:440f:ef24:8603:d9a1:273d:db16",
-        "latency": 3,
+        "ip": "2606:4700:3056:ee23:5486:938a:f3e1:47ef",
+        "latency": 16,
         "line": "CM",
-        "loss": 0,
+        "loss": 10,
         "node": "NETCUP",
         "speed": 1292,
-        "time": "2026-12-21 00:19:18"
+        "time": "2026-12-21 07:19:19"
     },
     {
         "colo": "Default",
-        "ip": "2606:4700:91b6:5261:b5bf:1a56:9c8a:8388",
-        "latency": 3,
-        "line": "CM",
-        "loss": 0,
+        "ip": "2606:4700:7:d93e:2c79:577e:29d6:844",
+        "latency": 16,
+        "line": "CT",
+        "loss": 10,
         "node": "NETCUP",
         "speed": 1292,
-        "time": "2026-12-21 00:19:18"
+        "time": "2026-12-21 07:19:19"
     },
     {
         "colo": "Default",
-        "ip": "2606:4700:91b6:72fe:14b3:3229:f204:d2a1",
-        "latency": 3,
-        "line": "CM",
-        "loss": 0,
-        "node": "NETCUP",
-        "speed": 1292,
-        "time": "2026-12-21 00:19:18"
-    },
-    {
-        "colo": "Default",
-        "ip": "2606:4700:8de8:be5f:e90c:c39f:b5ed:ff5f",
+        "ip": "2606:4700:7:d607:ff1b:492d:a60b:7533",
         "latency": 3,
         "line": "CT",
         "loss": 0,
         "node": "NETCUP",
         "speed": 1292,
-        "time": "2026-12-21 00:19:18"
+        "time": "2026-12-21 07:19:18"
     },
     {
         "colo": "Default",
-        "ip": "2606:4700:8de8:95ce:9904:98b7:d1f1:ee83",
+        "ip": "2606:4700:83bb:21f9:7cd9:748f:a34:e94b",
+        "latency": 144,
+        "line": "CT",
+        "loss": 0,
+        "node": "NETCUP",
+        "speed": 1292,
+        "time": "2026-12-21 07:19:18"
+    },
+    {
+        "colo": "Default",
+        "ip": "2606:4700:9769:15e4:f8b1:57f0:193e:f5da",
         "latency": 3,
         "line": "CT",
         "loss": 0,
         "node": "NETCUP",
         "speed": 1292,
-        "time": "2026-12-21 00:19:18"
+        "time": "2026-12-21 07:19:18"
     },
     {
         "colo": "Default",
-        "ip": "2606:4700:440f:ef24:8603:d9a1:273d:db16",
-        "latency": 3,
+        "ip": "2606:4700:3056:ee23:5486:938a:f3e1:47ef",
+        "latency": 16,
         "line": "CT",
-        "loss": 0,
+        "loss": 10,
         "node": "NETCUP",
         "speed": 1292,
-        "time": "2026-12-21 00:19:18"
+        "time": "2026-12-21 07:19:19"
     },
     {
         "colo": "Default",
-        "ip": "2606:4700:91b6:5261:b5bf:1a56:9c8a:8388",
-        "latency": 3,
-        "line": "CT",
-        "loss": 0,
+        "ip": "2606:4700:7:d93e:2c79:577e:29d6:844",
+        "latency": 16,
+        "line": "CU",
+        "loss": 10,
         "node": "NETCUP",
         "speed": 1292,
-        "time": "2026-12-21 00:19:18"
+        "time": "2026-12-21 07:19:19"
     },
     {
         "colo": "Default",
-        "ip": "2606:4700:91b6:72fe:14b3:3229:f204:d2a1",
-        "latency": 3,
-        "line": "CT",
-        "loss": 0,
-        "node": "NETCUP",
-        "speed": 1292,
-        "time": "2026-12-21 00:19:18"
-    },
-    {
-        "colo": "Default",
-        "ip": "2606:4700:8de8:be5f:e90c:c39f:b5ed:ff5f",
+        "ip": "2606:4700:7:d607:ff1b:492d:a60b:7533",
         "latency": 3,
         "line": "CU",
         "loss": 0,
         "node": "NETCUP",
         "speed": 1292,
-        "time": "2026-12-21 00:19:18"
+        "time": "2026-12-21 07:19:18"
     },
     {
         "colo": "Default",
-        "ip": "2606:4700:8de8:95ce:9904:98b7:d1f1:ee83",
+        "ip": "2606:4700:83bb:21f9:7cd9:748f:a34:e94b",
+        "latency": 144,
+        "line": "CU",
+        "loss": 0,
+        "node": "NETCUP",
+        "speed": 1292,
+        "time": "2026-12-21 07:19:18"
+    },
+    {
+        "colo": "Default",
+        "ip": "2606:4700:9769:15e4:f8b1:57f0:193e:f5da",
         "latency": 3,
         "line": "CU",
         "loss": 0,
         "node": "NETCUP",
         "speed": 1292,
-        "time": "2026-12-21 00:19:18"
+        "time": "2026-12-21 07:19:18"
     },
     {
         "colo": "Default",
-        "ip": "2606:4700:440f:ef24:8603:d9a1:273d:db16",
-        "latency": 3,
+        "ip": "2606:4700:3056:ee23:5486:938a:f3e1:47ef",
+        "latency": 16,
         "line": "CU",
-        "loss": 0,
+        "loss": 10,
         "node": "NETCUP",
         "speed": 1292,
-        "time": "2026-12-21 00:19:18"
-    },
-    {
-        "colo": "Default",
-        "ip": "2606:4700:91b6:5261:b5bf:1a56:9c8a:8388",
-        "latency": 3,
-        "line": "CU",
-        "loss": 0,
-        "node": "NETCUP",
-        "speed": 1292,
-        "time": "2026-12-21 00:19:18"
-    },
-    {
-        "colo": "Default",
-        "ip": "2606:4700:91b6:72fe:14b3:3229:f204:d2a1",
-        "latency": 3,
-        "line": "CU",
-        "loss": 0,
-        "node": "NETCUP",
-        "speed": 1292,
-        "time": "2026-12-21 00:19:18"
+        "time": "2026-12-21 07:19:19"
     }
 ]
